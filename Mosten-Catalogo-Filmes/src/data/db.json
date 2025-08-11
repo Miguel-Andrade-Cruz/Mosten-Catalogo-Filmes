@@ -1,0 +1,27 @@
+{
+  "ratingData": {
+    "likes": 23,
+    "dislikes": 22
+  },
+  
+  "contents": [
+    {
+      "title": "Senhor dos Anéis",
+      "genre": "Ficção",
+      "description": "...",
+      "imageURL": "https://ingresso-a.akamaihd.net/b2b/production/uploads/article/image/2234/d45163fa3f8009035a843bcaf876e810.jpg"
+    },
+    {
+      "title": "Tá dando onda",
+      "genre": "Animação",
+      "description": "...",
+      "imageURL": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqnEBEeZpxuJOm8lNIm6KgSBVXZoGvgm1HGeCFvTwt5e12__yDDjNb_-JB_nI5_sUP6uTHkItaFWlCOklI7zodSzxGyFnAguhkTScyQsb95oyL3a7PxIxNs_izHm5GSrvqquMoJw35tnA/s1600/ta-dando-onda.jpg"
+    },
+    {
+      "title": "Guardiões da Galáxia",
+      "genre": "Ficção",
+      "description": "...",
+      "imageURL": "https://noticiasdatv.uol.com.br/media/_versions/artigos_2021/disney-guardioes-da-galaxia-vol-3-karen-gillan-chris-pratt-dave-bautista_fixed_large.jpg"
+    }
+  ]
+}
